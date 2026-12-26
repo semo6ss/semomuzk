@@ -1,0 +1,6 @@
+{
+  "name": "Ufuq Spatial AI Studio | أفق الذكاء المكاني",
+  "description": "Bilingual Arabic/English XR Blocks spatial AI studio with semantic search, live voice conversations, text-to-speech, and Cloud SQL persistence.",
+  "requestFramePermissions": ["microphone"],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
